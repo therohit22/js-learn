@@ -41,3 +41,12 @@ const obj3 = {...obj1, ...obj2};
 
 console.log(obj3);
 
+
+
+
+Method	What it returns
+Object.keys()	Array of keys
+Object.values()	Array of values
+Object.entries()	Array of key-value pairs
+Object.fromEntries()	Object from key-value pairs
+
